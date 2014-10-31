@@ -17,7 +17,7 @@
  - 切り替えるシーンのリスト
 - fadeOutDone()
  - フェードアウトが終了したら呼ばせる。nextScenesの最初のものをnowSceneに置き換えて、fadeInを呼び出す。
-- nextChange()
+- fadeInDone()
  - 次のシーンの切り替えがあるかをチェック。あれば、nowScene.unbindEvents()を呼び出す
  - 次のシーンがなければ、nowScene.bindEvents()を呼び出して、シーン切り替え完了
 - setKey(datas)
@@ -40,8 +40,8 @@
  - ない場合は、すぐに新しいシーンへ。am1.scene.fadeOutDone()を呼び出す。prototypeで設定
 - fadeIn()
  - 写真を移動させたり、フェードインさせるなどのシーンの開始時アニメ処理
- - 完了したら、am1.scene.nextChange()を呼び出す。
- - ない場合はすぐにam1.scene.nextChange()を呼び出す
+ - 完了したら、am1.scene.fadeInDone()を呼び出す。
+ - ない場合はすぐにam1.scene.fadeInDone()を呼び出す
 - bindEvents()
  - キーを設定して、マスクを削除する
  - 単発で呼び出してよい
